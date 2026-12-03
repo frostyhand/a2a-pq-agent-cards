@@ -1,0 +1,35 @@
+{
+  "name": "PQ Test Merchant Agent",
+  "description": "Test card for dual ES256 + ML-DSA-44 signatures",
+  "version": "1.0.0",
+  "supportedInterfaces": [
+    {
+      "url": "https://agent.example.com/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "provider": {
+    "organization": "Example",
+    "url": "https://example.com"
+  },
+  "capabilities": {
+    "streaming": true
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "checkout",
+      "name": "Checkout",
+      "description": "Places an order",
+      "tags": [
+        "commerce"
+      ]
+    }
+  ]
+}

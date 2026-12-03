@@ -1,0 +1,16 @@
+MLDsa derives from AsymmetricAlgorithm: False; MLDsa.IsSupported: False
+dotnet | jwks-es256-only.json | ImportPublicJsonWebKey-by-kid | card-es256-only.json | PASS (kid ec-1)
+dotnet | jwks-es256-only.json | ImportPublicJsonWebKey-by-kid | card-mldsa44-only.json | FAIL Signature 0: algorithm 'ML-DSA-44' is not accepted.
+dotnet | jwks-es256-only.json | ImportPublicJsonWebKey-by-kid | card-es256-then-mldsa44.json | PASS (kid ec-1)
+dotnet | jwks-es256-only.json | ImportPublicJsonWebKey-by-kid | card-mldsa44-then-es256.json | PASS (kid ec-1)
+dotnet | jwks-es256-only.json | ImportPublicJsonWebKey-by-kid | card-es256-broken-mldsa44-good.json | FAIL Signature 0: the signature does not verify. / Signature 1: algorithm 'ML-DSA-44' is not accepted.
+dotnet | jwks-both.json | ImportPublicJsonWebKey-by-kid | card-es256-only.json | PASS (kid ec-1)
+dotnet | jwks-both.json | ImportPublicJsonWebKey-by-kid | card-mldsa44-only.json | FAIL Signature 0: algorithm 'ML-DSA-44' is not accepted.
+dotnet | jwks-both.json | ImportPublicJsonWebKey-by-kid | card-es256-then-mldsa44.json | PASS (kid ec-1)
+dotnet | jwks-both.json | ImportPublicJsonWebKey-by-kid | card-mldsa44-then-es256.json | PASS (kid ec-1)
+dotnet | jwks-both.json | ImportPublicJsonWebKey-by-kid | card-es256-broken-mldsa44-good.json | FAIL Signature 0: the signature does not verify. / Signature 1: algorithm 'ML-DSA-44' is not accepted.
+dotnet | jwks-mldsa44-first.json | ImportPublicJsonWebKey-by-kid | card-es256-only.json | PASS (kid ec-1)
+dotnet | jwks-mldsa44-first.json | ImportPublicJsonWebKey-by-kid | card-mldsa44-only.json | FAIL Signature 0: algorithm 'ML-DSA-44' is not accepted.
+dotnet | jwks-mldsa44-first.json | ImportPublicJsonWebKey-by-kid | card-es256-then-mldsa44.json | PASS (kid ec-1)
+dotnet | jwks-mldsa44-first.json | ImportPublicJsonWebKey-by-kid | card-mldsa44-then-es256.json | PASS (kid ec-1)
+dotnet | jwks-mldsa44-first.json | ImportPublicJsonWebKey-by-kid | card-es256-broken-mldsa44-good.json | FAIL Signature 0: the signature does not verify. / Signature 1: algorithm 'ML-DSA-44' is not accepted.

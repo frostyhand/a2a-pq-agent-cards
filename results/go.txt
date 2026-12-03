@@ -1,0 +1,19 @@
+go crypto/mldsa independent check of the ML-DSA-44 card signature: PASS
+go | jwks-es256-only.json | JWKSKeyResolver | card-es256-only.json | PASS
+go | jwks-es256-only.json | JWKSKeyResolver | card-mldsa44-only.json | FAIL agent card signature verification failed: signature verification failed: key resolution failed: no trusted key for kid "mldsa-1" at "https://agent.example....
+go | jwks-es256-only.json | JWKSKeyResolver | card-es256-then-mldsa44.json | PASS
+go | jwks-es256-only.json | JWKSKeyResolver | card-mldsa44-then-es256.json | PASS
+go | jwks-es256-only.json | JWKSKeyResolver | card-es256-broken-mldsa44-good.json | FAIL agent card signature verification failed: signature verification failed
+signature verification failed: key resolution failed: no trusted key for kid "mldsa...
+go | jwks-both.json | JWKSKeyResolver | card-es256-only.json | PASS
+go | jwks-both.json | JWKSKeyResolver | card-mldsa44-only.json | FAIL agent card signature verification failed: signature verification failed: key resolution failed: no trusted key for kid "mldsa-1" at "https://agent.example....
+go | jwks-both.json | JWKSKeyResolver | card-es256-then-mldsa44.json | PASS
+go | jwks-both.json | JWKSKeyResolver | card-mldsa44-then-es256.json | PASS
+go | jwks-both.json | JWKSKeyResolver | card-es256-broken-mldsa44-good.json | FAIL agent card signature verification failed: signature verification failed
+signature verification failed: key resolution failed: no trusted key for kid "mldsa...
+go | jwks-mldsa44-first.json | JWKSKeyResolver | card-es256-only.json | PASS
+go | jwks-mldsa44-first.json | JWKSKeyResolver | card-mldsa44-only.json | FAIL agent card signature verification failed: signature verification failed: key resolution failed: no trusted key for kid "mldsa-1" at "https://agent.example....
+go | jwks-mldsa44-first.json | JWKSKeyResolver | card-es256-then-mldsa44.json | PASS
+go | jwks-mldsa44-first.json | JWKSKeyResolver | card-mldsa44-then-es256.json | PASS
+go | jwks-mldsa44-first.json | JWKSKeyResolver | card-es256-broken-mldsa44-good.json | FAIL agent card signature verification failed: signature verification failed
+signature verification failed: key resolution failed: no trusted key for kid "mldsa...

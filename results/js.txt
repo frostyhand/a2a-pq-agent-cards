@@ -1,0 +1,20 @@
+js | jwks-es256-only.json | jwk-by-kid | card-es256-only.json | PASS
+js | jwks-es256-only.json | jwk-by-kid | card-mldsa44-only.json | FAIL No valid signatures found on agent card.
+js | jwks-es256-only.json | jwk-by-kid | card-es256-then-mldsa44.json | PASS
+js | jwks-es256-only.json | jwk-by-kid | card-mldsa44-then-es256.json | PASS
+js | jwks-es256-only.json | jwk-by-kid | card-es256-broken-mldsa44-good.json | FAIL No valid signatures found on agent card.
+js | jwks-es256-only.json | createLocalJWKSet | card-es256-only.json | PASS
+js | jwks-es256-only.json | createLocalJWKSet | card-mldsa44-only.json | FAIL No valid signatures found on agent card.
+js | jwks-es256-only.json | createLocalJWKSet | card-es256-then-mldsa44.json | PASS
+js | jwks-es256-only.json | createLocalJWKSet | card-mldsa44-then-es256.json | PASS
+js | jwks-es256-only.json | createLocalJWKSet | card-es256-broken-mldsa44-good.json | FAIL No valid signatures found on agent card.
+js | jwks-both.json | jwk-by-kid | card-es256-only.json | PASS
+js | jwks-both.json | jwk-by-kid | card-mldsa44-only.json | PASS
+js | jwks-both.json | jwk-by-kid | card-es256-then-mldsa44.json | PASS
+js | jwks-both.json | jwk-by-kid | card-mldsa44-then-es256.json | PASS
+js | jwks-both.json | jwk-by-kid | card-es256-broken-mldsa44-good.json | PASS
+js | jwks-both.json | createLocalJWKSet | card-es256-only.json | PASS
+js | jwks-both.json | createLocalJWKSet | card-mldsa44-only.json | PASS
+js | jwks-both.json | createLocalJWKSet | card-es256-then-mldsa44.json | PASS
+js | jwks-both.json | createLocalJWKSet | card-mldsa44-then-es256.json | PASS
+js | jwks-both.json | createLocalJWKSet | card-es256-broken-mldsa44-good.json | PASS
